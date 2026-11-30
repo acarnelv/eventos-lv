@@ -33,7 +33,7 @@
 <body>
 <div class="wrap">
   <h1>Agenda del <i>Fòrum Futur Municipal</i></h1>
-  <p class="sub">1 de desembre de 2026 <span class="sep">|</span> De 8.45 h a 14.35 h</p>
+  <p class="sub">1 de desembre de 2026 <span class="sep">|</span> De 8.45 h a 14.25 h</p>
   <table><tbody id="agenda"></tbody></table>
   <p class="notes">Agenda subjecta a canvis.</p>
 </div>
@@ -51,18 +51,17 @@ const AGENDA = [
   ["10:30 - 10:35", "**Bloc 2.** Seguretat. Introducció\nA càrrec de **Rosa del Amo**, 3a tinenta d'alcaldia i regidora d'Esports, Seguretat, Comunicació i Fons Europeus de Badalona"],
   ["10:35 - 11:10", "**Bloc 2.** Seguretat. Taula rodona\n**Fèlix Larrosa Piqué**, alcalde de Lleida\n**Marc Aloy Guàrdia**, alcalde de Manresa\n**Marta Farrés Falgueras**, alcaldessa de Sabadell\n**Filo Cañete**, alcaldessa de Sant Adrià de Besòs\nModera: **Toni Muñoz**"],
   ["11:10 - 11:50", "**Pausa.** Cafè networking"],
-  ["11:50 - 12:00", "**Bloc 3.** Habitatge. Ponència institucional\nA càrrec de **Jaume Collboni**, alcalde de Barcelona"],
-  ["12:00 - 12:05", "**Bloc 3.** Habitatge. Introducció\nA càrrec de **David Bote**, alcalde de Mataró i president de la FMC"],
-  ["12:05 - 12:40", "**Bloc 3.** Habitatge. Taula rodona\n**Pere Granados**, alcalde de Salou\n**Rubén Viñuales Elías**, alcalde de Tarragona\n**Mireia González Sáez**, alcaldessa de Santa Coloma de Gramenet\n**Olga Morales**, alcaldessa de Viladecans\nModera: **Xavi Bundó**"],
-  ["12:40 - 12:55", "**Bloc 4.** Col·laboració publicoprivada. Ponència empresarial: la visió empresarial davant els reptes de la ciutat i l'habitatge\nA càrrec de **Carles Sala**, vicesecretari general tècnic de l'APCE"],
-  ["12:55 - 13:25", "**Bloc 4.** Col·laboració publicoprivada. Taula I: la ciutat que volem: mobilitat, espai públic i qualitat de vida\n**Mateu Homs**, director executiu de Benito\n**Josep Maria Martí**, president de Moventia\n**Felipe Campos**, conseller delegat d'Aigües de Barcelona\n**Marta Ciurana Paradeda**, directora general de GBI Paprec\nModera: **Mireia Garolera**"],
-  ["13:25 - 13:55", "**Bloc 4.** Col·laboració publicoprivada. Taula II: el futur dels serveis urbans: aigua, circularitat i sostenibilitat\n**Xavier Balagué**, responsable de Relacions amb Administracions Locals i Regionals a Catalunya d'Ecoembes\n**Jordi Ferrando Cuadradas**, director de la Zona Nordest d'FCC Medi Ambient\n**Fermín Gómez Esteban**, director de Copisa Integra\nModera: **Sara Sans**"],
-  ["13:55 - 14:05", "**Bloc 5.** Representació municipal. Ponència en representació dels municipis grans\nA càrrec d'**Antonio Balmón**, vicepresident executiu de l'AMB i alcalde de Cornellà de Llobregat"],
-  ["14:05 - 14:15", "**Bloc 5.** Representació municipal. Ponència en representació de 540 municipis petits\nA càrrec de **Jaume Gilabert**, alcalde de Montgai"],
-  ["14:15 - 14:25", "**Bloc 6.** Entrevista institucional\nAmb **Albert Dalmau**, conseller de la Presidència de la Generalitat de Catalunya, a càrrec d'**Enric Sierra**"],
-  ["14:25 - 14:30", "**Cloenda institucional**\nA càrrec d'**Albert Dalmau**, conseller de la Presidència de la Generalitat de Catalunya"],
-  ["14:30 - 14:35", "**Cloenda de la jornada**\nA càrrec de *La Vanguardia*"],
-  ["14:35", "**Còctel networking**"]
+  ["11:50 - 11:55", "**Bloc 3.** Habitatge. Introducció\nA càrrec de **David Bote**, alcalde de Mataró i president de la FMC"],
+  ["11:55 - 12:30", "**Bloc 3.** Habitatge. Taula rodona\n**Pere Granados**, alcalde de Salou\n**Rubén Viñuales Elías**, alcalde de Tarragona\n**Mireia González Sáez**, alcaldessa de Santa Coloma de Gramenet\n**Olga Morales**, alcaldessa de Viladecans\nModera: **Xavi Bundó**"],
+  ["12:30 - 12:45", "**Bloc 4.** Col·laboració publicoprivada. Ponència empresarial: la visió empresarial davant els reptes de la ciutat i l'habitatge\nA càrrec de **Carles Sala**, vicesecretari general tècnic de l'APCE"],
+  ["12:45 - 13:15", "**Bloc 4.** Col·laboració publicoprivada. Taula I: la ciutat que volem: mobilitat, espai públic i qualitat de vida\n**Mateu Homs**, director executiu de Benito\n**Josep Maria Martí**, president de Moventia\n**Felipe Campos**, conseller delegat d'Aigües de Barcelona\n**Marta Ciurana Paradeda**, directora general de GBI Paprec\nModera: **Mireia Garolera**"],
+  ["13:15 - 13:45", "**Bloc 4.** Col·laboració publicoprivada. Taula II: el futur dels serveis urbans: aigua, circularitat i sostenibilitat\n**Xavier Balagué**, responsable de Relacions amb Administracions Locals i Regionals a Catalunya d'Ecoembes\n**Jordi Ferrando Cuadradas**, director de la Zona Nordest d'FCC Medi Ambient\n**Fermín Gómez Esteban**, director de Copisa Integra\nModera: **Sara Sans**"],
+  ["13:45 - 13:55", "**Bloc 5.** Representació municipal. Ponència institucional\nA càrrec de **Jaume Collboni**, alcalde de Barcelona"],
+  ["13:55 - 14:05", "**Bloc 5.** Representació municipal. Ponència en representació de 540 municipis petits\nA càrrec de **Jaume Gilabert**, alcalde de Montgai"],
+  ["14:05 - 14:15", "**Bloc 6.** Entrevista institucional\nAmb **Albert Dalmau**, conseller de la Presidència de la Generalitat de Catalunya, a càrrec d'**Enric Sierra**"],
+  ["14:15 - 14:20", "**Cloenda institucional**\nA càrrec d'**Albert Dalmau**, conseller de la Presidència de la Generalitat de Catalunya"],
+  ["14:20 - 14:25", "**Cloenda de la jornada**\nA càrrec de *La Vanguardia*"],
+  ["14:25", "**Còctel networking**"]
 ];
 
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
